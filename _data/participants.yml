@@ -1,0 +1,7 @@
+# 可按姓名或单位排序。示例名单请在正式发布前替换或删除。
+- name: "Alex Example"
+  affiliation: "Example University"
+- name: "Bailey Sample"
+  affiliation: "Institute of Mathematics"
+- name: "Casey Demo"
+  affiliation: "Somewhere University"

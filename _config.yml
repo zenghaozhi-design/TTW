@@ -1,0 +1,12 @@
+title: "International Conference on Geometry and Topology"
+short_title: "ICGT 2027"
+description: "An international conference on geometry and topology."
+url: "" # 发布后可填写 https://USERNAME.github.io
+baseurl: "" # 若使用 username.github.io/repository-name，请填写 /repository-name
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

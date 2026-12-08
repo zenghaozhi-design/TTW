@@ -1,0 +1,12 @@
+- group: "Scientific Committee"
+  members:
+    - name: "Professor A. Organizer"
+      affiliation: "Example University"
+    - name: "Professor B. Organizer"
+      affiliation: "Another University"
+- group: "Organizing Committee"
+  members:
+    - name: "Dr. C. Coordinator"
+      affiliation: "Example University"
+    - name: "Dr. D. Coordinator"
+      affiliation: "Example University"
